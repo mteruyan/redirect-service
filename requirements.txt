@@ -1,0 +1,6 @@
+flask==3.0.3
+psycopg2-binary==2.9.9
+cloud-sql-python-connector==1.9.0
+SQLAlchemy==2.0.30
+gunicorn==22.0.0
+pg8000==1.31.2
